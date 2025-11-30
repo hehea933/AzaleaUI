@@ -1,0 +1,10 @@
+{
+  "package": "com.azalea.azaleaui.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "ClientPickupMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
